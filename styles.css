@@ -1,0 +1,159 @@
+:root {
+    --primary: #004C94;
+    --secondar: #F7941D;
+    --botao: #F7941D;
+    --background: #FFFFFF;
+    --fonte-principal: 'Inter';
+}
+
+body {
+    background-color: var(--background);
+    color: var(--primary);
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.principal {
+    background-image: url("img/Background.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    align-items: center;
+    text-align: center;
+}
+
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.container_caixa {
+    margin: 0 6em;
+}
+
+.container_botao{
+    background-color:var(--botao);
+    border-radius: 5px;
+    padding: 1em;
+    color: var(--background);
+    display: block;
+    text-decoration: none;
+    margin-top: 1em;
+}
+
+.botao_secundario {
+    background-color: transparent;
+    border: 2px solid var(--background);
+}
+
+.container_titulo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.container_aviso {
+    font-size: 12px;
+    color: var(--secondar);
+}
+
+.container_imagem {
+    margin: 1em 0 2em 0;
+}
+
+.secundario_imagem {
+    width: 80%;
+}
+
+.secundario {
+    align-items: center;
+    margin: 0 10em;
+}
+
+.descricao_titulo {
+    font-weight: 700;
+    font-size: 48px;
+    color: var(--primary);
+    margin-bottom: 0.1em;
+}
+
+.descricao_texto {
+    color: var(--secondar);
+}
+
+.secundario_botao{
+    display: inline-block;
+    margin-top: 1em;
+}
+
+.container_descricao {
+    padding: 2em;
+}
+
+.dispositivos_lista {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 5em 0;
+}
+
+.dispositivos{
+    text-align: center;
+}
+
+.dispositivos_titulo {
+    font-size: 48px;
+    color: var(--primary);
+}
+
+.lista_item {
+    font-size: 32px;
+    color: var(--primary);
+}
+
+.dispositivos_lista img {
+    filter: brightness(0) saturate(100%) invert(57%) sepia(84%) saturate(747%)
+    hue-rotate(350deg) contrast(95%);
+}
+
+.rodape_lista{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin-top: 1em;
+}
+
+.lista_link{
+    text-decoration: none;
+    color: var(--primary);
+    margin-left: 1em;
+}
+
+.rodape_texto{
+    margin: 1em;
+    color: var(--secondar);
+    font-size: 14px;
+}
+
+.rodape{
+    text-align: center;
+    margin: 5em 3em;
+}
+
+.rodape_logo{
+    width: 120px;
+    height: auto;
+}
+
+.lista_link a:hover{
+    color: var(--secondar);
+}
+
+.container_botao:hover{
+    background-color: var(--primary);
+}
